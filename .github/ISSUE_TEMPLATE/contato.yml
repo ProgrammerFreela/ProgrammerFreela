@@ -1,0 +1,27 @@
+name: Mandar um recado
+description: Fale comigo sobre um projeto, uma parceria ou uma dúvida.
+title: "Contato: "
+labels: ["contato"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado pelo contato! Esta mensagem vira uma issue **pública**, então não coloque telefone, e-mail nem dados pessoais. Eu respondo aqui mesmo.
+  - type: dropdown
+    id: assunto
+    attributes:
+      label: Assunto
+      options:
+        - Projeto novo
+        - Parceria
+        - Dúvida sobre um trabalho
+        - Outro
+    validations:
+      required: true
+  - type: textarea
+    id: mensagem
+    attributes:
+      label: Mensagem
+      description: Conte em poucas linhas o que você precisa.
+    validations:
+      required: true

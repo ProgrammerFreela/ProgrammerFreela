@@ -1,0 +1,68 @@
+name: Pedir orçamento
+description: Conte o projeto em poucas linhas e receba um retorno por aqui mesmo.
+title: "Orçamento: "
+labels: ["orçamento"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### Antes de começar
+        **Esta issue é pública:** qualquer pessoa pode ler o que você escrever aqui.
+        Não coloque telefone, e-mail, endereço, nome de cliente nem dados sigilosos.
+        Se o projeto for confidencial, descreva só o tipo de trabalho. Eu respondo nesta issue e, se fizer sentido, combinamos um canal privado.
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo de projeto
+      description: Escolha o que mais se aproxima. Pode marcar mais de um.
+      multiple: true
+      options:
+        - IA e agentes
+        - Web 3D e motion
+        - App (iOS ou web)
+        - Design system
+        - SaaS completo
+        - Outro
+    validations:
+      required: true
+  - type: dropdown
+    id: prazo
+    attributes:
+      label: Prazo desejado
+      options:
+        - Até 1 mês
+        - De 1 a 3 meses
+        - De 3 a 6 meses
+        - Sem prazo fechado
+    validations:
+      required: true
+  - type: dropdown
+    id: investimento
+    attributes:
+      label: Faixa de investimento
+      description: Só para eu propor um escopo do tamanho certo. Não é compromisso.
+      options:
+        - Até R$ 5 mil
+        - De R$ 5 mil a R$ 15 mil
+        - De R$ 15 mil a R$ 40 mil
+        - Acima de R$ 40 mil
+        - Ainda não sei
+    validations:
+      required: true
+  - type: textarea
+    id: descricao
+    attributes:
+      label: Descrição do projeto
+      description: O que precisa existir no fim? Para quem é? O que já existe hoje?
+      placeholder: |
+        Ex.: um painel de vendas para a equipe comercial acompanhar metas do mês.
+        Hoje usamos planilhas; queremos algo no navegador, com login e gráficos.
+    validations:
+      required: true
+  - type: checkboxes
+    id: ciente
+    attributes:
+      label: Confirmação
+      options:
+        - label: Entendo que esta issue é pública e não incluí telefone, e-mail nem dados sigilosos.
+          required: true

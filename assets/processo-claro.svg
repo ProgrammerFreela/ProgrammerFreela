@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" aria-labelledby="t d">
+<title id="t">Como trabalho: diagnóstico, escopo fechado, entregas semanais e entrega limpa.</title>
+<desc id="d">Quatro etapas ligadas por um fio que acende devagar, uma única vez.</desc>
+<style>
+.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+
+.fio{stroke-dasharray:646.5;animation:acende 4.2s cubic-bezier(.45,0,.25,1) 0.6s both}
+@keyframes acende{from{stroke-dashoffset:646.5}to{stroke-dashoffset:0}}
+.no{animation:liga .7s ease-out both}
+@keyframes liga{from{opacity:0}to{opacity:1}}
+.n0{animation-delay:0.60s}
+.n1{animation-delay:1.89s}
+.n2{animation-delay:3.18s}
+.n3{animation-delay:4.46s}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+<filter id="relevo" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="a"/>
+  <feOffset in="a" dx="4" dy="5" result="a2"/>
+  <feFlood flood-color="#000" flood-opacity="0.12"/>
+  <feComposite in2="a2" operator="in" result="sombra"/>
+  <feGaussianBlur in="SourceAlpha" stdDeviation="7" result="b"/>
+  <feOffset in="b" dx="-3" dy="-3" result="b2"/>
+  <feFlood flood-color="#fff" flood-opacity="0.9"/>
+  <feComposite in2="b2" operator="in" result="luz"/>
+  <feMerge><feMergeNode in="luz"/><feMergeNode in="sombra"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="poco" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+  <feComponentTransfer in="SourceAlpha" result="inv"><feFuncA type="table" tableValues="1 0"/></feComponentTransfer>
+  <feGaussianBlur in="inv" stdDeviation="2.6" result="ib"/>
+  <feOffset in="ib" dx="2" dy="2.6" result="io"/>
+  <feFlood flood-color="#000" flood-opacity="0.16"/>
+  <feComposite in2="io" operator="in"/>
+  <feComposite in2="SourceAlpha" operator="in" result="sin"/>
+  <feOffset in="ib" dx="-1.5" dy="-2" result="lo"/>
+  <feFlood flood-color="#fff" flood-opacity="0.95"/>
+  <feComposite in2="lo" operator="in"/>
+  <feComposite in2="SourceAlpha" operator="in" result="lin"/>
+  <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="sin"/><feMergeNode in="lin"/></feMerge>
+</filter>
+<filter id="saliente" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="2" result="a"/>
+  <feOffset in="a" dx="1.6" dy="2.2" result="a2"/>
+  <feFlood flood-color="#000" flood-opacity="0.2"/>
+  <feComposite in2="a2" operator="in" result="sombra"/>
+  <feGaussianBlur in="SourceAlpha" stdDeviation="2.6" result="b"/>
+  <feOffset in="b" dx="-1.2" dy="-1.2" result="b2"/>
+  <feFlood flood-color="#fff" flood-opacity="0.95"/>
+  <feComposite in2="b2" operator="in" result="luz"/>
+  <feMerge><feMergeNode in="luz"/><feMergeNode in="sombra"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="halo" x="-100%" y="-100%" width="300%" height="300%">
+  <feGaussianBlur stdDeviation="4"/>
+</filter></defs>
+
+<defs>
+  <radialGradient id="luzcanto" gradientUnits="userSpaceOnUse" cx="13" cy="13" r="887.3">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.55"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="aresta" gradientUnits="userSpaceOnUse" x1="0" y1="13" x2="0" y2="237">
+    <stop offset="0" stop-color="rgba(255,255,255,1)"/>
+    <stop offset="0.35" stop-color="rgba(0,0,0,0.06)"/>
+    <stop offset="1" stop-color="rgba(0,0,0,0.06)"/>
+  </linearGradient>
+  <clipPath id="recorte"><rect x="13" y="13" width="934" height="224" rx="20"/></clipPath>
+</defs>
+<g filter="url(#relevo)"><rect x="13" y="13" width="934" height="224" rx="20" fill="#F5F5F3"/></g>
+<rect x="13" y="13" width="934" height="224" rx="20" fill="url(#luzcanto)"/>
+<rect x="13.5" y="13.5" width="933" height="223" rx="19.5" fill="none" stroke="url(#aresta)" stroke-width="1"/>
+<text x="49" y="59" class="m" font-size="13.5" font-weight="500" fill="#7A7A74" text-anchor="start" letter-spacing="2.16">COMO TRABALHO</text>
+<text x="911" y="59" class="m" font-size="13.5" font-weight="500" fill="#7A7A74" text-anchor="end" letter-spacing="2.16">DO PRIMEIRO CONTATO À ENTREGA</text>
+<line x1="71" y1="106.2" x2="717.5" y2="106.2" stroke="rgba(255,255,255,0.95)" stroke-width="3" stroke-linecap="round"/>
+<line x1="71" y1="105" x2="717.5" y2="105" stroke="#DADAD5" stroke-width="3" stroke-linecap="round"/>
+<line class="fio" x1="71" y1="105" x2="717.5" y2="105" stroke="#4D7C0F" stroke-width="1.86" stroke-linecap="round"/>
+<circle cx="71" cy="105" r="22" fill="#F5F5F3" filter="url(#saliente)"/>
+<circle class="no n0" cx="71" cy="105" r="20.5" fill="none" stroke="#4D7C0F" stroke-width="1.6"/>
+<text x="71" y="109.6" class="m" font-size="13" font-weight="600" fill="#151515" text-anchor="middle">01</text>
+<text x="49" y="169" class="s" font-size="19.5" font-weight="700" fill="#151515" text-anchor="start" letter-spacing="-0.3">Diagnóstico</text>
+<text x="49" y="197" class="s" font-size="16.5" font-weight="400" fill="#55554F" text-anchor="start">Conversa para achar o</text>
+<text x="49" y="218" class="s" font-size="16.5" font-weight="400" fill="#55554F" text-anchor="start">problema que importa.</text>
+<circle cx="286.5" cy="105" r="22" fill="#F5F5F3" filter="url(#saliente)"/>
+<circle class="no n1" cx="286.5" cy="105" r="20.5" fill="none" stroke="#4D7C0F" stroke-width="1.6"/>
+<text x="286.5" y="109.6" class="m" font-size="13" font-weight="600" fill="#151515" text-anchor="middle">02</text>
+<text x="264.5" y="169" class="s" font-size="19.5" font-weight="700" fill="#151515" text-anchor="start" letter-spacing="-0.3">Escopo fechado</text>
+<text x="264.5" y="197" class="s" font-size="16.5" font-weight="400" fill="#55554F" text-anchor="start">Requisitos e preço no</text>
+<text x="264.5" y="218" class="s" font-size="16.5" font-weight="400" fill="#55554F" text-anchor="start">papel antes do código.</text>
+<circle cx="502" cy="105" r="22" fill="#F5F5F3" filter="url(#saliente)"/>
+<circle class="no n2" cx="502" cy="105" r="20.5" fill="none" stroke="#4D7C0F" stroke-width="1.6"/>
+<text x="502" y="109.6" class="m" font-size="13" font-weight="600" fill="#151515" text-anchor="middle">03</text>
+<text x="480" y="169" class="s" font-size="19.5" font-weight="700" fill="#151515" text-anchor="start" letter-spacing="-0.3">Entregas semanais</text>
+<text x="480" y="197" class="s" font-size="16.5" font-weight="400" fill="#55554F" text-anchor="start">Algo rodando para você</text>
+<text x="480" y="218" class="s" font-size="16.5" font-weight="400" fill="#55554F" text-anchor="start">testar toda semana.</text>
+<circle cx="717.5" cy="105" r="22" fill="#F5F5F3" filter="url(#saliente)"/>
+<circle class="no n3" cx="717.5" cy="105" r="20.5" fill="none" stroke="#4D7C0F" stroke-width="1.6"/>
+<text x="717.5" y="109.6" class="m" font-size="13" font-weight="600" fill="#151515" text-anchor="middle">04</text>
+<text x="695.5" y="169" class="s" font-size="19.5" font-weight="700" fill="#151515" text-anchor="start" letter-spacing="-0.3">Entrega limpa</text>
+<text x="695.5" y="197" class="s" font-size="16.5" font-weight="400" fill="#55554F" text-anchor="start">Código, acessos e docs</text>
+<text x="695.5" y="218" class="s" font-size="16.5" font-weight="400" fill="#55554F" text-anchor="start">sem pontas soltas.</text>
+</svg>

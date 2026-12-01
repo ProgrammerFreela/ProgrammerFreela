@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="252" viewBox="0 0 320 252" role="img" aria-labelledby="t d">
+<title id="t">Apps e design systems: Nihongo e Metric Flow.</title>
+<desc id="d">Ladrilho de serviço da grade bento.</desc>
+<style>
+.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+<filter id="relevo" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="a"/>
+  <feOffset in="a" dx="4" dy="5" result="a2"/>
+  <feFlood flood-color="#000" flood-opacity="0.12"/>
+  <feComposite in2="a2" operator="in" result="sombra"/>
+  <feGaussianBlur in="SourceAlpha" stdDeviation="7" result="b"/>
+  <feOffset in="b" dx="-3" dy="-3" result="b2"/>
+  <feFlood flood-color="#fff" flood-opacity="0.9"/>
+  <feComposite in2="b2" operator="in" result="luz"/>
+  <feMerge><feMergeNode in="luz"/><feMergeNode in="sombra"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="poco" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+  <feComponentTransfer in="SourceAlpha" result="inv"><feFuncA type="table" tableValues="1 0"/></feComponentTransfer>
+  <feGaussianBlur in="inv" stdDeviation="2.6" result="ib"/>
+  <feOffset in="ib" dx="2" dy="2.6" result="io"/>
+  <feFlood flood-color="#000" flood-opacity="0.16"/>
+  <feComposite in2="io" operator="in"/>
+  <feComposite in2="SourceAlpha" operator="in" result="sin"/>
+  <feOffset in="ib" dx="-1.5" dy="-2" result="lo"/>
+  <feFlood flood-color="#fff" flood-opacity="0.95"/>
+  <feComposite in2="lo" operator="in"/>
+  <feComposite in2="SourceAlpha" operator="in" result="lin"/>
+  <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="sin"/><feMergeNode in="lin"/></feMerge>
+</filter>
+<filter id="saliente" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="2" result="a"/>
+  <feOffset in="a" dx="1.6" dy="2.2" result="a2"/>
+  <feFlood flood-color="#000" flood-opacity="0.2"/>
+  <feComposite in2="a2" operator="in" result="sombra"/>
+  <feGaussianBlur in="SourceAlpha" stdDeviation="2.6" result="b"/>
+  <feOffset in="b" dx="-1.2" dy="-1.2" result="b2"/>
+  <feFlood flood-color="#fff" flood-opacity="0.95"/>
+  <feComposite in2="b2" operator="in" result="luz"/>
+  <feMerge><feMergeNode in="luz"/><feMergeNode in="sombra"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="halo" x="-100%" y="-100%" width="300%" height="300%">
+  <feGaussianBlur stdDeviation="4"/>
+</filter></defs>
+
+<defs>
+  <radialGradient id="luzcanto" gradientUnits="userSpaceOnUse" cx="13" cy="13" r="279.3">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.55"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="aresta" gradientUnits="userSpaceOnUse" x1="0" y1="13" x2="0" y2="239">
+    <stop offset="0" stop-color="rgba(255,255,255,1)"/>
+    <stop offset="0.35" stop-color="rgba(0,0,0,0.06)"/>
+    <stop offset="1" stop-color="rgba(0,0,0,0.06)"/>
+  </linearGradient>
+  <clipPath id="recorte"><rect x="13" y="13" width="294" height="226" rx="20"/></clipPath>
+</defs>
+<g filter="url(#relevo)"><rect x="13" y="13" width="294" height="226" rx="20" fill="#F5F5F3"/></g>
+<rect x="13" y="13" width="294" height="226" rx="20" fill="url(#luzcanto)"/>
+<rect x="13.5" y="13.5" width="293" height="225" rx="19.5" fill="none" stroke="url(#aresta)" stroke-width="1"/>
+<rect x="39" y="39" width="54" height="54" rx="14" fill="#EAEAE6" filter="url(#poco)"/>
+<g filter="url(#saliente)"><rect x="52.77" y="52.77" width="11.34" height="11.34" rx="3.18" fill="#3A3A37"/><rect x="67.89" y="52.77" width="11.34" height="11.34" rx="3.18" fill="#3A3A37"/><rect x="52.77" y="67.89" width="11.34" height="11.34" rx="3.18" fill="#3A3A37"/><rect x="67.89" y="67.89" width="11.34" height="11.34" rx="3.18" fill="#4D7C0F"/></g>
+<text x="39" y="133" class="s" font-size="22.5" font-weight="700" fill="#151515" text-anchor="start" letter-spacing="-0.4">Apps e design systems</text>
+<text x="39" y="163" class="s" font-size="17" font-weight="400" fill="#55554F" text-anchor="start">Tokens, componentes e</text>
+<text x="39" y="185" class="s" font-size="17" font-weight="400" fill="#55554F" text-anchor="start">relevo até o último pixel.</text>
+<text x="39" y="218" class="m" font-size="12.5" font-weight="500" fill="#7A7A74" text-anchor="start" letter-spacing="2">NIHONGO · METRIC FLOW</text>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="590" viewBox="0 0 960 590" role="img" aria-labelledby="t d">
+<title id="t">ls -la ~/projetos</title>
+<desc id="d">Listagem dos 6 projetos privados: orbit, devicelab-terminal, nihongo, web-3d, metric-flow e pirilampo, cada um com uma linha de descrição.</desc>
+<style>
+.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.pre{white-space:pre}
+.it{animation:it .45s ease-out both}
+@keyframes it{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+<filter id="relevo" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="a"/>
+  <feOffset in="a" dx="4" dy="5" result="a2"/>
+  <feFlood flood-color="#000" flood-opacity="0.12"/>
+  <feComposite in2="a2" operator="in" result="sombra"/>
+  <feGaussianBlur in="SourceAlpha" stdDeviation="7" result="b"/>
+  <feOffset in="b" dx="-3" dy="-3" result="b2"/>
+  <feFlood flood-color="#fff" flood-opacity="0.9"/>
+  <feComposite in2="b2" operator="in" result="luz"/>
+  <feMerge><feMergeNode in="luz"/><feMergeNode in="sombra"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="poco" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+  <feComponentTransfer in="SourceAlpha" result="inv"><feFuncA type="table" tableValues="1 0"/></feComponentTransfer>
+  <feGaussianBlur in="inv" stdDeviation="2.6" result="ib"/>
+  <feOffset in="ib" dx="2" dy="2.6" result="io"/>
+  <feFlood flood-color="#000" flood-opacity="0.16"/>
+  <feComposite in2="io" operator="in"/>
+  <feComposite in2="SourceAlpha" operator="in" result="sin"/>
+  <feOffset in="ib" dx="-1.5" dy="-2" result="lo"/>
+  <feFlood flood-color="#fff" flood-opacity="0.95"/>
+  <feComposite in2="lo" operator="in"/>
+  <feComposite in2="SourceAlpha" operator="in" result="lin"/>
+  <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="sin"/><feMergeNode in="lin"/></feMerge>
+</filter>
+<filter id="saliente" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="2" result="a"/>
+  <feOffset in="a" dx="1.6" dy="2.2" result="a2"/>
+  <feFlood flood-color="#000" flood-opacity="0.2"/>
+  <feComposite in2="a2" operator="in" result="sombra"/>
+  <feGaussianBlur in="SourceAlpha" stdDeviation="2.6" result="b"/>
+  <feOffset in="b" dx="-1.2" dy="-1.2" result="b2"/>
+  <feFlood flood-color="#fff" flood-opacity="0.95"/>
+  <feComposite in2="b2" operator="in" result="luz"/>
+  <feMerge><feMergeNode in="luz"/><feMergeNode in="sombra"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="halo" x="-100%" y="-100%" width="300%" height="300%">
+  <feGaussianBlur stdDeviation="4"/>
+</filter></defs>
+
+<defs>
+  <radialGradient id="luzcanto" gradientUnits="userSpaceOnUse" cx="13" cy="13" r="887.3">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.55"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="aresta" gradientUnits="userSpaceOnUse" x1="0" y1="13" x2="0" y2="577">
+    <stop offset="0" stop-color="rgba(255,255,255,1)"/>
+    <stop offset="0.35" stop-color="rgba(0,0,0,0.06)"/>
+    <stop offset="1" stop-color="rgba(0,0,0,0.06)"/>
+  </linearGradient>
+  <clipPath id="recorte"><rect x="13" y="13" width="934" height="564" rx="20"/></clipPath>
+</defs>
+<g filter="url(#relevo)"><rect x="13" y="13" width="934" height="564" rx="20" fill="#F5F5F3"/></g>
+<rect x="13" y="13" width="934" height="564" rx="20" fill="url(#luzcanto)"/>
+<rect x="13.5" y="13.5" width="933" height="563" rx="19.5" fill="none" stroke="url(#aresta)" stroke-width="1"/>
+
+<g clip-path="url(#recorte)"><rect x="13" y="13" width="934" height="50" fill="rgba(0,0,0,0.022)"/></g>
+<line x1="13" x2="947" y1="63" y2="63" stroke="#000" stroke-opacity="0.07"/>
+<line x1="13" x2="947" y1="64" y2="64" stroke="#fff" stroke-opacity="0.95"/>
+<circle cx="40" cy="38.0" r="6.5" fill="#EAEAE6" filter="url(#poco)"/>
+<circle cx="62" cy="38.0" r="6.5" fill="#EAEAE6" filter="url(#poco)"/>
+<circle cx="84" cy="38.0" r="6.5" fill="#EAEAE6" filter="url(#poco)"/>
+<text x="480.0" y="43.6" class="m" font-size="15" fill="#55554F" text-anchor="middle"><tspan fill="#7A7A74">yago@rio:~$</tspan> ls -la ~/projetos</text>
+<text x="49" y="114.5" class="m" font-size="19.5" fill="#7A7A74">total 6  <tspan fill="#B0B0AA">· todos privados</tspan></text>
+<g class="it" style="animation-delay:0.35s"><text x="49" y="154.0" class="m pre" font-size="19.5"><tspan fill="#7A7A74">drwx------</tspan>  <tspan fill="#7A7A74">416</tspan>  <tspan fill="#55554F">nov 26</tspan>  <tspan fill="#4D7C0F" font-weight="700">orbit/</tspan></text><text x="306.4" y="183.0" class="m" font-size="19.5" fill="#B0B0AA">└</text><text x="329.8" y="183.0" class="m" font-size="19.5" fill="#55554F">App iOS de agentes de IA 24h na nuvem</text></g>
+<g class="it" style="animation-delay:0.51s"><text x="49" y="226.0" class="m pre" font-size="19.5"><tspan fill="#7A7A74">drwx------</tspan>  <tspan fill="#7A7A74">384</tspan>  <tspan fill="#55554F">nov 20</tspan>  <tspan fill="#4D7C0F" font-weight="700">devicelab-terminal/</tspan></text><text x="306.4" y="255.0" class="m" font-size="19.5" fill="#B0B0AA">└</text><text x="329.8" y="255.0" class="m" font-size="19.5" fill="#55554F">Veja seu app como cada aparelho o mostra</text></g>
+<g class="it" style="animation-delay:0.67s"><text x="49" y="298.0" class="m pre" font-size="19.5"><tspan fill="#7A7A74">drwx------</tspan>  <tspan fill="#7A7A74">448</tspan>  <tspan fill="#55554F">nov 08</tspan>  <tspan fill="#4D7C0F" font-weight="700">nihongo/</tspan></text><text x="306.4" y="327.0" class="m" font-size="19.5" fill="#B0B0AA">└</text><text x="329.8" y="327.0" class="m" font-size="19.5" fill="#55554F">Atlas de app de japonês + design system</text></g>
+<g class="it" style="animation-delay:0.83s"><text x="49" y="370.0" class="m pre" font-size="19.5"><tspan fill="#7A7A74">drwx------</tspan>  <tspan fill="#7A7A74">352</tspan>  <tspan fill="#55554F">out 29</tspan>  <tspan fill="#4D7C0F" font-weight="700">web-3d/</tspan></text><text x="306.4" y="399.0" class="m" font-size="19.5" fill="#B0B0AA">└</text><text x="329.8" y="399.0" class="m" font-size="19.5" fill="#55554F">Loja 3D com scroll cinematográfico</text></g>
+<g class="it" style="animation-delay:0.99s"><text x="49" y="442.0" class="m pre" font-size="19.5"><tspan fill="#7A7A74">drwx------</tspan>  <tspan fill="#7A7A74">320</tspan>  <tspan fill="#55554F">out 14</tspan>  <tspan fill="#4D7C0F" font-weight="700">metric-flow/</tspan></text><text x="306.4" y="471.0" class="m" font-size="19.5" fill="#B0B0AA">└</text><text x="329.8" y="471.0" class="m" font-size="19.5" fill="#55554F">Dashboard de vendas neomórfico</text></g>
+<g class="it" style="animation-delay:1.15s"><text x="49" y="514.0" class="m pre" font-size="19.5"><tspan fill="#7A7A74">drwx------</tspan>  <tspan fill="#7A7A74">288</tspan>  <tspan fill="#55554F">set 30</tspan>  <tspan fill="#4D7C0F" font-weight="700">pirilampo/</tspan></text><text x="306.4" y="543.0" class="m" font-size="19.5" fill="#B0B0AA">└</text><text x="329.8" y="543.0" class="m" font-size="19.5" fill="#55554F">Arcade de arena no navegador</text></g>
+</svg>

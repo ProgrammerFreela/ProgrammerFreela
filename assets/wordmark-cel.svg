@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="186" viewBox="0 0 384 186" role="img" aria-labelledby="t d">
+<title id="t">YAGO em ASCII 3D</title>
+<desc id="d">Janela de terminal com YAGO em letras de bloco no estilo ANSI Shadow, sombra em linhas duplas e um brilho lima que passa devagar.</desc>
+<style>
+.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.pre{white-space:pre}
+.feixe{animation:feixe 9s cubic-bezier(.45,0,.25,1) 1.2s infinite;transform:translateX(-204px)}
+@keyframes feixe{0%{transform:translateX(-204px)}38%{transform:translateX(369px)}100%{transform:translateX(369px)}}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+<filter id="relevo" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="2.75" result="a"/>
+  <feOffset in="a" dx="2.2" dy="2.75" result="a2"/>
+  <feFlood flood-color="#000" flood-opacity="0.6"/>
+  <feComposite in2="a2" operator="in" result="sombra"/>
+  <feGaussianBlur in="SourceAlpha" stdDeviation="3.85" result="b"/>
+  <feOffset in="b" dx="-1.65" dy="-1.65" result="b2"/>
+  <feFlood flood-color="#fff" flood-opacity="0.035"/>
+  <feComposite in2="b2" operator="in" result="luz"/>
+  <feMerge><feMergeNode in="luz"/><feMergeNode in="sombra"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="poco" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+  <feComponentTransfer in="SourceAlpha" result="inv"><feFuncA type="table" tableValues="1 0"/></feComponentTransfer>
+  <feGaussianBlur in="inv" stdDeviation="1.43" result="ib"/>
+  <feOffset in="ib" dx="1.1" dy="1.43" result="io"/>
+  <feFlood flood-color="#000" flood-opacity="0.85"/>
+  <feComposite in2="io" operator="in"/>
+  <feComposite in2="SourceAlpha" operator="in" result="sin"/>
+  <feOffset in="ib" dx="-0.83" dy="-1.1" result="lo"/>
+  <feFlood flood-color="#fff" flood-opacity="0.06"/>
+  <feComposite in2="lo" operator="in"/>
+  <feComposite in2="SourceAlpha" operator="in" result="lin"/>
+  <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="sin"/><feMergeNode in="lin"/></feMerge>
+</filter>
+<filter id="saliente" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="a"/>
+  <feOffset in="a" dx="0.88" dy="1.21" result="a2"/>
+  <feFlood flood-color="#000" flood-opacity="0.7"/>
+  <feComposite in2="a2" operator="in" result="sombra"/>
+  <feGaussianBlur in="SourceAlpha" stdDeviation="1.43" result="b"/>
+  <feOffset in="b" dx="-0.66" dy="-0.66" result="b2"/>
+  <feFlood flood-color="#fff" flood-opacity="0.09"/>
+  <feComposite in2="b2" operator="in" result="luz"/>
+  <feMerge><feMergeNode in="luz"/><feMergeNode in="sombra"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="halo" x="-100%" y="-100%" width="300%" height="300%">
+  <feGaussianBlur stdDeviation="2.2"/>
+</filter>
+<clipPath id="face"><rect x="27.50" y="55.00" width="18.80" height="16.00"/><rect x="83.90" y="55.00" width="18.80" height="16.00"/><rect x="121.50" y="55.00" width="47.00" height="16.00"/><rect x="196.70" y="55.00" width="56.40" height="16.00"/><rect x="281.30" y="55.00" width="56.40" height="16.00"/><rect x="36.90" y="72.00" width="18.80" height="16.00"/><rect x="74.50" y="72.00" width="18.80" height="16.00"/><rect x="112.10" y="72.00" width="18.80" height="16.00"/><rect x="159.10" y="72.00" width="18.80" height="16.00"/><rect x="187.30" y="72.00" width="18.80" height="16.00"/><rect x="271.90" y="72.00" width="18.80" height="16.00"/><rect x="328.30" y="72.00" width="18.80" height="16.00"/><rect x="46.30" y="89.00" width="37.60" height="16.00"/><rect x="112.10" y="89.00" width="65.80" height="16.00"/><rect x="187.30" y="89.00" width="18.80" height="16.00"/><rect x="234.30" y="89.00" width="28.20" height="16.00"/><rect x="271.90" y="89.00" width="18.80" height="16.00"/><rect x="328.30" y="89.00" width="18.80" height="16.00"/><rect x="55.70" y="106.00" width="18.80" height="16.00"/><rect x="112.10" y="106.00" width="18.80" height="16.00"/><rect x="159.10" y="106.00" width="18.80" height="16.00"/><rect x="187.30" y="106.00" width="18.80" height="16.00"/><rect x="243.70" y="106.00" width="18.80" height="16.00"/><rect x="271.90" y="106.00" width="18.80" height="16.00"/><rect x="328.30" y="106.00" width="18.80" height="16.00"/><rect x="55.70" y="123.00" width="18.80" height="16.00"/><rect x="112.10" y="123.00" width="18.80" height="16.00"/><rect x="159.10" y="123.00" width="18.80" height="16.00"/><rect x="196.70" y="123.00" width="56.40" height="16.00"/><rect x="281.30" y="123.00" width="56.40" height="16.00"/></clipPath>
+<linearGradient id="feixe" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C8F25A" stop-opacity="0"/><stop offset="0.45" stop-color="#F6FFE0" stop-opacity="0"/><stop offset="0.5" stop-color="#F6FFE0" stop-opacity="0.85"/><stop offset="0.55" stop-color="#C8F25A" stop-opacity="0.35"/><stop offset="1" stop-color="#C8F25A" stop-opacity="0"/></linearGradient>
+<linearGradient id="rosto" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4F4F2"/><stop offset="1" stop-color="#CFCFCC"/></linearGradient></defs>
+
+<defs>
+  <radialGradient id="luzcanto" gradientUnits="userSpaceOnUse" cx="7" cy="7" r="351.5">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.045"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="aresta" gradientUnits="userSpaceOnUse" x1="0" y1="7" x2="0" y2="179">
+    <stop offset="0" stop-color="rgba(255,255,255,0.11)"/>
+    <stop offset="0.35" stop-color="rgba(255,255,255,0.03)"/>
+    <stop offset="1" stop-color="rgba(255,255,255,0.03)"/>
+  </linearGradient>
+  <clipPath id="recorte"><rect x="7" y="7" width="370" height="172" rx="13"/></clipPath>
+</defs>
+<g filter="url(#relevo)"><rect x="7" y="7" width="370" height="172" rx="13" fill="#151515"/></g>
+<rect x="7" y="7" width="370" height="172" rx="13" fill="url(#luzcanto)"/>
+<rect x="7.5" y="7.5" width="369" height="171" rx="12.5" fill="none" stroke="url(#aresta)" stroke-width="1"/>
+
+<g clip-path="url(#recorte)"><rect x="7" y="7" width="370" height="34" fill="rgba(255,255,255,0.022)"/></g>
+<line x1="7" x2="377" y1="41" y2="41" stroke="#000" stroke-opacity="0.5"/>
+<line x1="7" x2="377" y1="42" y2="42" stroke="#fff" stroke-opacity="0.04"/>
+<circle cx="24" cy="24.0" r="4.6" fill="#101010" filter="url(#poco)"/>
+<circle cx="39" cy="24.0" r="4.6" fill="#101010" filter="url(#poco)"/>
+<circle cx="54" cy="24.0" r="4.6" fill="#101010" filter="url(#poco)"/>
+<text x="363" y="28.3" class="m" font-size="12" fill="#A6A6A3" text-anchor="end"><tspan fill="#7E7E7B">~$</tspan> ./wordmark.sh --name</text>
+
+<path d="M46.30 61.90H52.60V72.00M46.30 65.10H49.40V72.00M102.70 61.90H109.00V72.00M102.70 65.10H105.80V72.00M168.50 61.90H174.80V72.00M168.50 65.10H171.60V72.00M253.10 61.90H259.40V72.00M253.10 65.10H256.20V72.00M337.70 61.90H344.00V72.00M337.70 65.10H340.80V72.00M30.60 72.00V82.10H36.90M33.80 72.00V78.90H36.90M55.70 78.90H62.00V89.00M55.70 82.10H58.80V89.00M102.70 78.90H96.40V89.00M102.70 82.10H99.60V89.00M109.00 72.00V82.10H102.70M105.80 72.00V78.90H102.70M140.30 78.90H134.00V89.00M140.30 82.10H137.20V89.00M140.30 78.90H149.70M140.30 82.10H149.70M149.70 78.90H159.10M149.70 82.10H159.10M177.90 78.90H184.20V89.00M177.90 82.10H181.00V89.00M215.50 78.90H209.20V89.00M215.50 82.10H212.40V89.00M215.50 78.90H224.90M215.50 82.10H224.90M224.90 78.90H234.30M224.90 82.10H234.30M234.30 78.90H243.70M234.30 82.10H243.70M243.70 78.90H253.10M243.70 82.10H253.10M259.40 72.00V82.10H253.10M256.20 72.00V78.90H253.10M300.10 78.90H293.80V89.00M300.10 82.10H297.00V89.00M300.10 78.90H309.50M300.10 82.10H309.50M309.50 78.90H318.90M309.50 82.10H318.90M318.90 78.90H328.30M318.90 82.10H328.30M347.10 78.90H353.40V89.00M347.10 82.10H350.20V89.00M40.00 89.00V99.10H46.30M43.20 89.00V95.90H46.30M93.30 95.90H87.00V106.00M93.30 99.10H90.20V106.00M99.60 89.00V99.10H93.30M96.40 89.00V95.90H93.30M181.00 89.00V106.00M184.20 89.00V106.00M209.20 89.00V106.00M212.40 89.00V106.00M262.50 95.90H268.80V106.00M262.50 99.10H265.60V106.00M293.80 89.00V106.00M297.00 89.00V106.00M350.20 89.00V106.00M353.40 89.00V106.00M49.40 106.00V116.10H55.70M52.60 106.00V112.90H55.70M83.90 112.90H77.60V123.00M83.90 116.10H80.80V123.00M90.20 106.00V116.10H83.90M87.00 106.00V112.90H83.90M140.30 112.90H134.00V123.00M140.30 116.10H137.20V123.00M140.30 112.90H149.70M140.30 116.10H149.70M149.70 112.90H159.10M149.70 116.10H159.10M181.00 106.00V123.00M184.20 106.00V123.00M209.20 106.00V123.00M212.40 106.00V123.00M265.60 106.00V123.00M268.80 106.00V123.00M293.80 106.00V123.00M297.00 106.00V123.00M350.20 106.00V123.00M353.40 106.00V123.00M77.60 123.00V140.00M80.80 123.00V140.00M134.00 123.00V140.00M137.20 123.00V140.00M181.00 123.00V140.00M184.20 123.00V140.00M190.40 123.00V133.10H196.70M193.60 123.00V129.90H196.70M262.50 129.90H256.20V140.00M262.50 133.10H259.40V140.00M268.80 123.00V133.10H262.50M265.60 123.00V129.90H262.50M275.00 123.00V133.10H281.30M278.20 123.00V129.90H281.30M347.10 129.90H340.80V140.00M347.10 133.10H344.00V140.00M353.40 123.00V133.10H347.10M350.20 123.00V129.90H347.10M58.80 140.00V150.10H65.10M62.00 140.00V146.90H65.10M65.10 146.90H74.50M65.10 150.10H74.50M80.80 140.00V150.10H74.50M77.60 140.00V146.90H74.50M115.20 140.00V150.10H121.50M118.40 140.00V146.90H121.50M121.50 146.90H130.90M121.50 150.10H130.90M137.20 140.00V150.10H130.90M134.00 140.00V146.90H130.90M162.20 140.00V150.10H168.50M165.40 140.00V146.90H168.50M168.50 146.90H177.90M168.50 150.10H177.90M184.20 140.00V150.10H177.90M181.00 140.00V146.90H177.90M199.80 140.00V150.10H206.10M203.00 140.00V146.90H206.10M206.10 146.90H215.50M206.10 150.10H215.50M215.50 146.90H224.90M215.50 150.10H224.90M224.90 146.90H234.30M224.90 150.10H234.30M234.30 146.90H243.70M234.30 150.10H243.70M243.70 146.90H253.10M243.70 150.10H253.10M259.40 140.00V150.10H253.10M256.20 140.00V146.90H253.10M284.40 140.00V150.10H290.70M287.60 140.00V146.90H290.70M290.70 146.90H300.10M290.70 150.10H300.10M300.10 146.90H309.50M300.10 150.10H309.50M309.50 146.90H318.90M309.50 150.10H318.90M318.90 146.90H328.30M318.90 150.10H328.30M328.30 146.90H337.70M328.30 150.10H337.70M344.00 140.00V150.10H337.70M340.80 140.00V146.90H337.70" fill="none" stroke="#5A5A57" stroke-width="1.0" stroke-linecap="square"/>
+<g fill="url(#rosto)"><rect x="27.50" y="55.00" width="18.80" height="16.00"/><rect x="83.90" y="55.00" width="18.80" height="16.00"/><rect x="121.50" y="55.00" width="47.00" height="16.00"/><rect x="196.70" y="55.00" width="56.40" height="16.00"/><rect x="281.30" y="55.00" width="56.40" height="16.00"/><rect x="36.90" y="72.00" width="18.80" height="16.00"/><rect x="74.50" y="72.00" width="18.80" height="16.00"/><rect x="112.10" y="72.00" width="18.80" height="16.00"/><rect x="159.10" y="72.00" width="18.80" height="16.00"/><rect x="187.30" y="72.00" width="18.80" height="16.00"/><rect x="271.90" y="72.00" width="18.80" height="16.00"/><rect x="328.30" y="72.00" width="18.80" height="16.00"/><rect x="46.30" y="89.00" width="37.60" height="16.00"/><rect x="112.10" y="89.00" width="65.80" height="16.00"/><rect x="187.30" y="89.00" width="18.80" height="16.00"/><rect x="234.30" y="89.00" width="28.20" height="16.00"/><rect x="271.90" y="89.00" width="18.80" height="16.00"/><rect x="328.30" y="89.00" width="18.80" height="16.00"/><rect x="55.70" y="106.00" width="18.80" height="16.00"/><rect x="112.10" y="106.00" width="18.80" height="16.00"/><rect x="159.10" y="106.00" width="18.80" height="16.00"/><rect x="187.30" y="106.00" width="18.80" height="16.00"/><rect x="243.70" y="106.00" width="18.80" height="16.00"/><rect x="271.90" y="106.00" width="18.80" height="16.00"/><rect x="328.30" y="106.00" width="18.80" height="16.00"/><rect x="55.70" y="123.00" width="18.80" height="16.00"/><rect x="112.10" y="123.00" width="18.80" height="16.00"/><rect x="159.10" y="123.00" width="18.80" height="16.00"/><rect x="196.70" y="123.00" width="56.40" height="16.00"/><rect x="281.30" y="123.00" width="56.40" height="16.00"/></g>
+<g clip-path="url(#face)"><rect class="feixe" x="27.5" y="45.0" width="164" height="122" fill="url(#feixe)" transform="skewX(-18)"/></g>
+</svg>

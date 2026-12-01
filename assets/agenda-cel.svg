@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="222" viewBox="0 0 128 222" role="img" aria-labelledby="t d">
+<title id="t">Agenda de janeiro: 2 de 3 vagas ocupadas, 1 livre. Pedir orçamento.</title>
+<desc id="d">Três luzes de vaga: as acesas estão ocupadas, a de contorno lima está livre. O ladrilho abre o formulário de orçamento.</desc>
+<style>
+.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+
+.respira{animation:respira 4.2s ease-in-out infinite}
+@keyframes respira{0%,100%{opacity:1}50%{opacity:.38}}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+<filter id="relevo" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="2.75" result="a"/>
+  <feOffset in="a" dx="2.2" dy="2.75" result="a2"/>
+  <feFlood flood-color="#000" flood-opacity="0.6"/>
+  <feComposite in2="a2" operator="in" result="sombra"/>
+  <feGaussianBlur in="SourceAlpha" stdDeviation="3.85" result="b"/>
+  <feOffset in="b" dx="-1.65" dy="-1.65" result="b2"/>
+  <feFlood flood-color="#fff" flood-opacity="0.035"/>
+  <feComposite in2="b2" operator="in" result="luz"/>
+  <feMerge><feMergeNode in="luz"/><feMergeNode in="sombra"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="poco" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+  <feComponentTransfer in="SourceAlpha" result="inv"><feFuncA type="table" tableValues="1 0"/></feComponentTransfer>
+  <feGaussianBlur in="inv" stdDeviation="1.43" result="ib"/>
+  <feOffset in="ib" dx="1.1" dy="1.43" result="io"/>
+  <feFlood flood-color="#000" flood-opacity="0.85"/>
+  <feComposite in2="io" operator="in"/>
+  <feComposite in2="SourceAlpha" operator="in" result="sin"/>
+  <feOffset in="ib" dx="-0.83" dy="-1.1" result="lo"/>
+  <feFlood flood-color="#fff" flood-opacity="0.06"/>
+  <feComposite in2="lo" operator="in"/>
+  <feComposite in2="SourceAlpha" operator="in" result="lin"/>
+  <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="sin"/><feMergeNode in="lin"/></feMerge>
+</filter>
+<filter id="saliente" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="a"/>
+  <feOffset in="a" dx="0.88" dy="1.21" result="a2"/>
+  <feFlood flood-color="#000" flood-opacity="0.7"/>
+  <feComposite in2="a2" operator="in" result="sombra"/>
+  <feGaussianBlur in="SourceAlpha" stdDeviation="1.43" result="b"/>
+  <feOffset in="b" dx="-0.66" dy="-0.66" result="b2"/>
+  <feFlood flood-color="#fff" flood-opacity="0.09"/>
+  <feComposite in2="b2" operator="in" result="luz"/>
+  <feMerge><feMergeNode in="luz"/><feMergeNode in="sombra"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="halo" x="-100%" y="-100%" width="300%" height="300%">
+  <feGaussianBlur stdDeviation="2.2"/>
+</filter></defs>
+
+<defs>
+  <radialGradient id="luzcanto" gradientUnits="userSpaceOnUse" cx="7" cy="7" r="197.6">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.045"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="aresta" gradientUnits="userSpaceOnUse" x1="0" y1="7" x2="0" y2="215">
+    <stop offset="0" stop-color="rgba(255,255,255,0.11)"/>
+    <stop offset="0.35" stop-color="rgba(255,255,255,0.03)"/>
+    <stop offset="1" stop-color="rgba(255,255,255,0.03)"/>
+  </linearGradient>
+  <clipPath id="recorte"><rect x="7" y="7" width="114" height="208" rx="13"/></clipPath>
+</defs>
+<g filter="url(#relevo)"><rect x="7" y="7" width="114" height="208" rx="13" fill="#151515"/></g>
+<rect x="7" y="7" width="114" height="208" rx="13" fill="url(#luzcanto)"/>
+<rect x="7.5" y="7.5" width="113" height="207" rx="12.5" fill="none" stroke="url(#aresta)" stroke-width="1"/>
+<text x="19" y="34" class="m" font-size="10.5" font-weight="500" fill="#7E7E7B" text-anchor="start" letter-spacing="1.68">AGENDA</text>
+<circle cx="30" cy="61" r="11" fill="#101010" filter="url(#poco)"/>
+<circle cx="30" cy="61" r="7" fill="#DCDCD9" opacity="0.22" filter="url(#halo)"/>
+<circle cx="30" cy="61" r="6" fill="#DCDCD9" filter="url(#saliente)"/>
+<circle cx="60" cy="61" r="11" fill="#101010" filter="url(#poco)"/>
+<circle cx="60" cy="61" r="7" fill="#DCDCD9" opacity="0.22" filter="url(#halo)"/>
+<circle cx="60" cy="61" r="6" fill="#DCDCD9" filter="url(#saliente)"/>
+<circle cx="90" cy="61" r="11" fill="#101010" filter="url(#poco)"/>
+<g class="respira"><circle cx="90" cy="61" r="6" fill="none" stroke="#C8F25A" stroke-width="1.8"/><circle cx="90" cy="61" r="1.92" fill="#C8F25A"/></g>
+<text x="19" y="95" class="s" font-size="12" font-weight="400" fill="#A6A6A3" text-anchor="start">1 vaga livre</text>
+<text x="19" y="125" class="s" font-size="16.5" font-weight="700" fill="#EDEDEB" text-anchor="start" letter-spacing="-0.3">Aberta</text>
+<text x="19" y="145" class="s" font-size="16.5" font-weight="700" fill="#EDEDEB" text-anchor="start" letter-spacing="-0.3">em janeiro</text>
+<rect x="19" y="165" width="90" height="32" rx="16.0" fill="#C8F25A" filter="url(#saliente)"/>
+<text x="64" y="186" class="s" font-size="13.5" font-weight="700" fill="#151515" text-anchor="middle">Orçar →</text>
+</svg>
