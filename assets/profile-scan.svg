@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="613" viewBox="0 0 960 613" role="img" aria-labelledby="t d">
 <title id="t">Profile scan: retrato ASCII e ficha</title>
-<desc id="d">Retrato do Yago em ASCII revelado por uma linha de varredura, ao lado da ficha: ProgrammerFreela, Rio de Janeiro, IA, web 3D e apps, TypeScript 65,5%, desde 03/2025, 2.503 contribuições, 1.780 commits.</desc>
+<desc id="d">Retrato do Yago em ASCII revelado por uma linha de varredura, ao lado da ficha: ProgrammerFreela, Rio de Janeiro, IA, web 3D e apps, TypeScript 65,5%, desde 03/2025, 3.084 contribuições, 1.780 commits.</desc>
 <style>
 .s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
 .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
@@ -96,7 +96,7 @@
 <g class="lin" style="animation-delay:1.50s"><text x="535" y="218.5" class="m" font-size="19.5" fill="#A6A6A3">foco</text><text x="635.6" y="218.5" class="m" font-size="19.5" fill="#EDEDEB">IA, web 3D, apps</text></g>
 <g class="lin" style="animation-delay:1.90s"><text x="535" y="253.5" class="m" font-size="19.5" fill="#A6A6A3">stack</text><text x="635.6" y="253.5" class="m" font-size="19.5" fill="#EDEDEB">TypeScript 65,5%</text></g>
 <g class="lin" style="animation-delay:2.30s"><text x="535" y="288.5" class="m" font-size="19.5" fill="#A6A6A3">uptime</text><text x="635.6" y="288.5" class="m" font-size="19.5" fill="#EDEDEB">desde 03/2025</text></g>
-<g class="lin" style="animation-delay:2.70s"><text x="535" y="323.5" class="m" font-size="19.5" fill="#A6A6A3">contrib</text><text x="635.6" y="323.5" class="m" font-size="19.5" fill="#EDEDEB">2.503 no ano</text></g>
+<g class="lin" style="animation-delay:2.70s"><text x="535" y="323.5" class="m" font-size="19.5" fill="#A6A6A3">contrib</text><text x="635.6" y="323.5" class="m" font-size="19.5" fill="#EDEDEB">3.084 no ano</text></g>
 <g class="lin" style="animation-delay:3.10s"><text x="535" y="358.5" class="m" font-size="19.5" fill="#A6A6A3">commits</text><text x="635.6" y="358.5" class="m" font-size="19.5" fill="#EDEDEB">1.780</text></g>
 <g class="lin" style="animation-delay:3.50s"><text x="535" y="393.5" class="m" font-size="19.5" fill="#A6A6A3">repos</text><text x="635.6" y="393.5" class="m" font-size="19.5" fill="#EDEDEB">39 (38 privados)</text></g>
 <text x="535" y="522.44" class="m" font-size="12.5" font-weight="500" fill="#7E7E7B" text-anchor="start" letter-spacing="2">VARREDURA</text>
